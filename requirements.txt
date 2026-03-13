@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+jupyter
+transformers==5.3.0
+langchain
+langchain-huggingface
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+torchaudio==2.10.0+cu128
+langchain_core
+pymupdf
